@@ -1,0 +1,11 @@
+# O dataset tem ~144 MB e passa do limite de 100 MB do GitHub.
+# O notebook deve ler os dados pelo link da Base de Dados.
+*.csv
+*.parquet
+
+# Artefatos locais de execução
+*.pkl
+*.joblib
+__pycache__/
+.ipynb_checkpoints/
+.venv/
