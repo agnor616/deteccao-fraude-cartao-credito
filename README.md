@@ -42,6 +42,10 @@ Preencha a tabela com os valores obtidos na **classe de fraude (1)** do seu test
 ## Como executar
 
 ```bash
-pip install pandas numpy scikit-learn xgboost shap matplotlib
-jupyter notebook deteccao_fraude.ipynb
+python3 -m venv ~/.venvs/ml
+~/.venvs/ml/bin/pip install -r requirements.txt
+~/.venvs/ml/bin/jupyter lab deteccao_fraude.ipynb
 ```
+
+Ou abra o notebook no Google Colab (que já vem com as bibliotecas principais).
+O CSV **não** entra no repositório: o notebook lê os dados direto pelo link da Base de Dados.
